@@ -241,10 +241,10 @@ export default function CustomizationStudio({
               </div>
 
               {/* Cake Flavour */}
-              <div>
-                <label className="block text-sm font-semibold text-forest">
+              <div role="group" aria-labelledby="flavour-group-label">
+                <span id="flavour-group-label" className="block text-sm font-semibold text-forest">
                   Cake flavour <span className="text-burgundy">*</span>
-                </label>
+                </span>
                 <div className="mt-2.5 grid grid-cols-1 gap-2.5 sm:grid-cols-3">
                   {CAKES.map((cake) => {
                     const isSelected = selectedFlavour === cake.shortName;
@@ -277,10 +277,10 @@ export default function CustomizationStudio({
               </div>
 
               {/* Cake Weight */}
-              <div className="mt-6">
-                <label className="block text-sm font-semibold text-forest">
+              <div className="mt-6" role="group" aria-labelledby="weight-group-label">
+                <span id="weight-group-label" className="block text-sm font-semibold text-forest">
                   Cake weight <span className="text-burgundy">*</span>
-                </label>
+                </span>
                 <div className="mt-2.5 flex flex-wrap gap-2.5">
                   {WEIGHT_OPTIONS.map((option) => {
                     const isSelected = weight === option;
