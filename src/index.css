@@ -1,0 +1,94 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    font-size: 16px;
+    scroll-behavior: smooth;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  body {
+    background-color: #FFF8ED;
+    color: #432B23;
+    font-family: 'DM Sans', system-ui, -apple-system, sans-serif;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: 'Playfair Display', Georgia, serif;
+  }
+}
+
+/* Subtle natural linen/paper grain texture */
+.bg-natural-grain {
+  background-image: radial-gradient(rgba(67, 43, 35, 0.035) 1px, transparent 0);
+  background-size: 24px 24px;
+}
+
+/* 3D Perspective utilities for hero & cards */
+.perspective-1200 {
+  perspective: 1200px;
+}
+
+.preserve-3d {
+  transform-style: preserve-3d;
+}
+
+/* Subtle floating / breathing animation for hero centerpiece */
+@keyframes cake-breathe {
+  0%, 100% {
+    transform: translateY(0px) scale(1);
+  }
+  50% {
+    transform: translateY(-8px) scale(1.012);
+  }
+}
+
+@keyframes float-garnish-a {
+  0%, 100% {
+    transform: translate3d(0, 0, 24px) rotate(0deg);
+  }
+  50% {
+    transform: translate3d(4px, -10px, 32px) rotate(8deg);
+  }
+}
+
+@keyframes float-garnish-b {
+  0%, 100% {
+    transform: translate3d(0, 0, 18px) rotate(0deg);
+  }
+  50% {
+    transform: translate3d(-5px, -8px, 28px) rotate(-10deg);
+  }
+}
+
+.animate-cake-breathe {
+  animation: cake-breathe 5.5s ease-in-out infinite;
+}
+
+.animate-garnish-a {
+  animation: float-garnish-a 6.5s ease-in-out infinite;
+}
+
+.animate-garnish-b {
+  animation: float-garnish-b 7.2s ease-in-out infinite;
+}
+
+/* Safe area padding for sticky mobile CTA */
+.pb-safe {
+  padding-bottom: max(0.75rem, env(safe-area-inset-bottom));
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .animate-cake-breathe,
+  .animate-garnish-a,
+  .animate-garnish-b {
+    animation: none !important;
+  }
+}
