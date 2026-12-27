@@ -1,4 +1,12 @@
-# Vrundavan Bakery — Pipri, Wardha (Sample Preview)
+# Vrundavan Bakery — Storefront Concept
+
+![React](https://img.shields.io/badge/React-3776AB) ![Vite](https://img.shields.io/badge/Vite-009688) ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-646CFF)
+
+**Mobile-first cake catalogue and custom enquiry preview**
+
+[Source](src/)
+
+---
 
 A modern, mobile-first bakery storefront and custom cake enquiry preview built for **Vrundavan Bakery, Pipri, Wardha**.
 
@@ -60,3 +68,7 @@ To enable it later:
    `https://wa.me/${BAKERY_CONFIG.whatsapp.phoneNumber}?text=${encodeURIComponent(message)}`
    with `target="_blank" rel="noopener noreferrer"`.
 4. Rebuild and redeploy (`npm run build`).
+
+---
+
+Maintained by [Jay Thakre](https://github.com/jayy1506).
